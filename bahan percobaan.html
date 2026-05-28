@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF8">
+    <meta name="viewport" content="width-device-width, initial-scale=1.0">
+    <title>game tebak kotak</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #222;
+            color: white;
+        }
+
+        h1  {
+            margin-top: 20px;
+
+        }
+
+        #game  {
+            display: grid;
+            gird-template-columns:repeat(3, 120px);
+            gap: 15px;
+            jsutify-content: center;
+            margin-top: 30px;
+
+        }
+
+        .box  {
+            width: 120px;
+            height: 120px;
+            background: #3498db;
+            border-radius: 10px;
+            cursor: pointer;
+            ttransition: 0.2s;
+
+        }
+
+        .box:hover {
+            transfom: scale(1.05);
+
+        }
+
+        #score  {
+            font-size: 24px;
+            margin-top: 20px;
+
+        }
+
+        button  {
+            margin-top: 20px;
+            padding: 10px 20pc;
+            border: none;
+            border-radius: 8px;
+            background: #2ecc7i;
+            color: white;
+            font-size: 16px;
+            cursor: pointerr;
+
+        }
+
+        buttin:hover {
+            background: #27ae60;
+
+        }
+
+    </style>
+</head>
+<body>
+
+  <h1>game tebak kotak</h1>
+  <p>cari kotak hijau untuh mendapatkan point</p>
+
+  <div id="score">score: 0</div>
+
+  <div id="game"></div>
+
+  <button onclick="startgame()">main lagi</button>
+
+  <script>
+      const game = document.getElementById('game');
+      const scoreText = document.getElementById('score');
+
+      let correctbox =c 0;
+      let
+  </script>
+</body>
+</html>
